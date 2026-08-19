@@ -1,0 +1,16 @@
+
+County Name                   District Name                             School Name  CHARTER  NUM11  API11  NUM12  API12  NUM13  Average API 2013  AA_API11  AA_API12  AA_API13  AS_API13  WH_API13  HI_API13  SD_NUM11  SD_NUM12  SD_NUM13
+-----------  ------------------------------  --------------------------------------  -------  -----  -----  -----  -----  -----  ----------------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+Alameda      Alameda County Office of Educa  FAME Public Charter                     D          986    777   1020    769    918               781       735       712       738       872       757       736       218       422       448
+Alameda      Alameda County Office of Educa  Envision Academy for Arts & Technology  D          200    643    221    605    226               669       620       568       635         .       672       696       150       167       180
+Alpine       Alpine County Unified           Diamond Valley Elementary                           48    823     58    795     61               805         .         .         .         .       868         .        27        33        33
+Amador       Amador County Office of Educat  County Community                                    74    597     68    593     95               656         .         .         .         .       707       609        44        49        67
+Amador       Amador County Office of Educat  Amador County Special Education                    122    484    119    483    112               524         .         .         .         .       515       534        78        86        78
+Butte        Butte County Office of Educati  CORE Butte Charter                      D          345    785    356    786    399               774         .         .         .         .       786       721       143       124       211
+Butte        Butte County Office of Educati  Learning Community Charter              Y          236    732    234    711    209               729         .         .         .         .       743       705       156       154       139
+Calaveras    Calaveras County Office of Edu  Calaveras River Academy                             32    478     31    498     23               543         .         .         .         .       561         .        23        28        20
+Calaveras    Calaveras County Office of Edu  Mountain Oaks                           Y          247    723    260    708    292               756         .         .         .         .       756       726        88       111       147
+Colusa       Colusa Unified                  Colusa Alternative Home                             42    605     32    605     34               627         .         .         .         .       736       575        11        10         9
+
+... 35 more observations (showing 10 of 45)
+

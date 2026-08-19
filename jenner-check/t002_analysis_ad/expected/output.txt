@@ -1,0 +1,63 @@
+Research Question - How does the         increase or decrease of African-American students affect the API score of the school ?
+Rationale- This analysis can be applied to any race byreplace the variable by that race. This would help us to identify if increase ordecrease of particular race will affect the API score .
+                                   Effect of African-American students  in API score
+
+
+County Name  Average APIs  Average API of African American 2013  Average API of African American 2012  Average API of African American 2011
+-----------  ------------  ------------------------------------  ------------------------------------  ------------------------------------
+Average APIs=MEAN
+
+County Name  Average APIs  Average API of African American 2013  Average API of African American 2012  Average API of African American 2011  
+Alameda      MEAN                                         686.5                                   640                                 677.5
+Kings        MEAN                                           584                                     .                                     .
+Los Angeles  MEAN                                           545                                   580                                   611
+
+
+This sas program uses a proc mean and proc print to produce the average api of the AmericanAfrican students grouped by county name
+Research Question - How does the increase  or decrease of Socioeconomically disadvantaged students affect the API score  of the school ?
+Rationale- This would help to see if the rating system should be modified based on the type of population of the school instead of using generic methodology for all schools.
+                            Effect of Socioeconomically disadvantaged students in API score
+
+
+ County Name  Average APIs  Average API of SocioEconomics in 2013  Average API of SocioEconomics in 2013  Average API of SocioEconomics in 2013
+------------  ------------  -------------------------------------  -------------------------------------  -------------------------------------
+Average APIs=MEAN
+
+ County Name  Average APIs  Average API of SocioEconomics in 2013  Average API of SocioEconomics in 2013  Average API of SocioEconomics in 2013  
+Alameda       MEAN                                            184                                  294.5                                    314
+Alpine        MEAN                                             27                                     33                                     33
+Amador        MEAN                                             61                                   67.5                                   72.5
+Butte         MEAN                                          149.5                                    139                                    175
+Calaveras     MEAN                                           55.5                                   69.5                                   83.5
+Colusa        MEAN                                             90                                   78.5                                   85.5
+Contra Costa  MEAN                                           16.5                                     15                                    9.5
+Del Norte     MEAN                                           43.5                                   27.5                                     25
+El Dorado     MEAN                                           56.5                                   72.5                                     84
+Fresno        MEAN                                             46                                   37.5                                     53
+
+... more observations (showing 10)
+
+
+This sas program uses a proc mean to produce the average api of the Socioeconomically disadvantaged students grouped by county name
+                  Research Question - What factors have contributed to increase of API of the school ?
+Rationale - This would help new schools to know what has worked so they can accomplish the same result using similar modelling of school.
+                                               Highest ranked API schools
+
+
+  Obs                           DNAME  api_mean
+-----  ------------------------------  --------
+    1  Alpine County Unified                805
+    2  Anderson Valley Unified              792
+    3  Contra Costa County Office of      753.5
+    4  Butte County Office of Educati     751.5
+    5  Big Valley Joint Unified             746
+    6  Fresno County Office of Educat     735.5
+    7  Mariposa County Unified              732
+    8  Kelseyville Unified                  731
+    9  Alameda County Office of Educa       725
+   10  Mariposa County Office of Educ       713
+
+... 18 more observations (showing 10 of 28)
+
+
+This sas program uses a proc mean and sort to produce the average api of the Top 10 schools 

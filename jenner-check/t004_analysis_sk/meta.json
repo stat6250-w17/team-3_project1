@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_sk",
+  "source_file": "STAT6250-01_w17-team-3_project1_data_analysis_by_SK.sas",
+  "source_blob_sha": "a69a386631ddd72b30fa56bd50f32e299e510c85",
+  "source_commit": "10d049ca68980b07a6c023ce9b8d28d288dc6062",
+  "notes": "Author SK's three research questions (top-10 districts by mean 2013 API, average API by race per county, directly-funded vs. non-directly-funded charter API) via PROC MEANS/PROC SORT/PROC PRINT, kept byte-for-byte from the analysis logic onward. Replaced only the leading %macro setup / %include OS-branch -- autoexec.sas now builds api_analytic_file directly from real sampled rows of the repo's own 14avgtx.xls."
+}

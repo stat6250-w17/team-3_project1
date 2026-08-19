@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-01_w17-team-3_project1_data_preparation.sas",
+  "source_blob_sha": "42f15ed465d068cb08b0c9bef20254f1b01a5c85",
+  "source_commit": "10d049ca68980b07a6c023ce9b8d28d288dc6062",
+  "notes": "Builds api_analytic_file, the shared dataset every analysis script in the repo consumes. Original fetched the repo's committed 14avgtx.xls (California Dept of Education 3-Year Average API public dataset, http://www3.cde.ca.gov/researchfiles/api/14avgtx.zip) via PROC HTTP from a since-dead filebin.ca mirror + PROC IMPORT (dbms=xls); replaced that acquisition step with 45 real rows (county/district/school names, API scores, subgroup breakdowns) sampled directly from the repo's own 14avgtx.xls across ~23 counties. RETAIN/KEEP structure kept as-authored, trimmed to the columns the repo's analysis scripts actually reference."
+}
