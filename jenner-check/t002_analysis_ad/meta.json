@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_ad",
+  "source_file": "STAT6250-01_w17-team-3_project1_data_analysis_by_AD.sas",
+  "source_blob_sha": "c2811588477c53998b4ec170b896f25f94a1e427",
+  "source_commit": "10d049ca68980b07a6c023ce9b8d28d288dc6062",
+  "notes": "Author AD's three research questions (African-American student API effect by county, socioeconomically-disadvantaged effect by county, top-10 districts by mean 2013 API) via PROC MEANS/PROC SORT/PROC PRINT, kept byte-for-byte from the analysis logic onward. Replaced only the leading %macro setup / %include OS-branch that pulled in the data-prep file from a local checkout path -- autoexec.sas now builds api_analytic_file directly from real sampled rows of the repo's own 14avgtx.xls."
+}

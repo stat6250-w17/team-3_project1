@@ -1,0 +1,50 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA api_analytic_file
+
+NOTE: Processing inline DATALINES (45 lines)
+
+NOTE: Read 45 rows from DATALINES.
+NOTE: Wrote api_analytic_file (45 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question - What are the top ten dis tricts having highest API score in year 2013 ?.
+NOTE: Option TITLE3 changed to Rationale-This would help us determine which  top 10 district have good average API, so that new school and underperfor mers can follow their best practices..
+NOTE: Option TITLE4 changed to TOP 10 District by Average API in 2013.
+NOTE: Option FOOTNOTE1 changed to The SAS steps in the program is calculating average API scrore for each district and dropping _TYPE_ from the output..
+NOTE: Option FOOTNOTE2 changed to The output of mean is sorted by Average API.
+NOTE: Option FOOTNOTE4 changed to We print the Top 10 Districts by Average API for 2013.
+NOTE: PROC MEANS
+NOTE: Output dataset api_analytic_mean_DNAME has 28 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=api_analytic_mean_DNAME
+
+NOTE: Read 28 rows from api_analytic_mean_DNAME.
+NOTE: Wrote api_analytic_mean_DNAME_sort (28 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=api_analytic_mean_DNAME_sort
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question -What are the average APIs  of major races for each county as compared with Average API for 2013.
+NOTE: Option TITLE3 changed to Rationale-This would help identify the races  that scores API below the average of overall county API.
+NOTE: Option TITLE4 changed to Average API by Race for each County in 2013.
+NOTE: Option FOOTNOTE1 changed to The SAS steps in the program calculates the average  API of major races in each county in 2013.
+NOTE: Option FOOTNOTE3 changed to We print APIs for major races in each County for 2013.
+NOTE: PROC MEANS
+NOTE: Output dataset api_analytic_mean has 24 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=api_analytic_mean
+
+NOTE: PROC PRINT completed: 23 observations printed, 7 variables
+NOTE: Option TITLE changed to Research Question -What are the average APIs  of Directly funded Charter Schools Vs Non-Directly Funded Charter.
+NOTE: Option TITLE3 changed to Rationale-This would help the state Governmen t look at API perforamce of Charter Schools and allocate proper funds.
+NOTE: Option TITLE4 changed to Y = Charter not directly funded.
+NOTE: Option TITLE5 changed to D = Charter Directly funded .
+NOTE: Option FOOTNOTE1 changed to The proc means steps in the program calculates the  average API for directly Vs Not directly funded Charter schools in 2013.
+NOTE: Option FOOTNOTE3 changed to Proc prints Average APIs for Charter schools for 2013.
+NOTE: PROC MEANS
+NOTE: Output dataset api_analytic_file_grpd has 3 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=api_analytic_file_grpd
+
+NOTE: PROC PRINT completed: 2 observations printed, 3 variables

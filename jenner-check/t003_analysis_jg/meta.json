@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_jg",
+  "source_file": "STAT6250-01_w17-team-3_project1_data_analysis_by_JG.sas",
+  "source_blob_sha": "85bb78229d49aeca7088074aa8a5b6c13004e655",
+  "source_commit": "10d049ca68980b07a6c023ce9b8d28d288dc6062",
+  "notes": "Author JG's three research questions (2012 enrollment by county, 2011-13 median enrollment by district, 2012 socioeconomically-disadvantaged quartiles by district) via PROC MEANS/PROC PRINT, kept byte-for-byte from the analysis logic onward. Replaced only the leading %macro setup / %include OS-branch -- autoexec.sas now builds api_analytic_file directly from real sampled rows of the repo's own 14avgtx.xls."
+}

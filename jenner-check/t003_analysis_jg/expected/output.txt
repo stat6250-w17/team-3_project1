@@ -1,0 +1,100 @@
+Research Question: What are the enrollment numb ers by county of students participating in the 2012 Academic Performance  Index survey?
+Rationale: Summary statistics for counties are  directly correlated to funding dollars.  This is a useful statistic to tr ack.
+                                                 First 30 Observations
+
+
+ County Name  # Students Participated: 2012
+------------  -----------------------------
+Calaveras                             145.5
+Colusa                                136.5
+Contra Costa                             44
+Del Norte                                47
+El Dorado                               190
+Fresno                                   58
+Glenn                                  42.5
+Humboldt                               38.5
+Imperial                                140
+Inyo                                     31
+Kern                                  249.5
+Kings                                  87.5
+Lake                                  325.5
+Lassen                                   45
+Los Angeles                             249
+Madera                                 38.5
+Marin                                    69
+Mariposa                               34.5
+Mendocino                               130
+
+
+The SAS step output addresses the question/o bjective by dropping type, and statistic information, and outputting just  raw counts.
+Additionally, we state the variable of inter est is specifically 'num12', the number of students enrolled in 2012, and  classified our output by county name.
+ classified our output by county name.
+Research Question: What are the middle values w ith respect to enrolment across the years 2011-13, classified by school d istrict?
+Rationale: Looking at middle values as opposed  to averages is important when one doesn't want to let outliers influence
+                          the high probability of finding a central tend ency, like an average.
+                                                 First 30 Observations
+
+
+                 District Name  Median 2011  Median 2012  Median 2013
+------------------------------  -----------  -----------  -----------
+Big Pine Unified                         31           26           23
+Big Valley Joint Unified                 94           76           79
+Butte County Office of Educati        290.5          295          304
+Calaveras County Office of Edu        139.5        145.5        157.5
+Colusa Unified                        149.5        136.5          138
+Contra Costa County Office of            43           44           34
+Del Norte County Office of Edu           53           47           55
+El Dorado County Office of Edu        198.5          190        187.5
+Fresno County Office of Educat         60.5           58         68.5
+Glenn County Office of Educati           65         42.5         49.5
+Humboldt County Office of Educ           42         38.5         46.5
+Imperial County Office of Educ          160          140          136
+Inyo County Office of Educatio           47           36           45
+Kelseyville Unified                     336        325.5          323
+Kern County Office of Educatio        179.5        249.5          259
+Kings County Office of Educati           95         87.5           90
+Lassen County Office of Educat           19           14           16
+Los Angeles County Office of E          241          249          244
+Madera County Office of Educat         30.5         38.5           79
+Marin County Office of Educati           74           69           62
+Mariposa County Office of Educ           18           29           25
+Mariposa County Unified                  55           40           24
+Mendocino County Office of Edu           59           54           39
+
+
+The output addresses the question/objective  by classifying on district name, and summarizing on counts of student enr ollments across the years 2011-13.
+Research Question: What are the 2012 quartiles  of socioeconomically disadvantaged students included in the 2012 Growth A PI, by District?
+Rationale: When talking about groups it is impo rtant to know what quartile breakdown is all about.  Most specifically: b enchmarking.
+                   Setting up benchmarks in the plannaing and subs equent resolving of poverty issues
+             is often super important in order to gauge succ ess or failure of social scholastic programs.
+                                                 First 30 Observations
+
+
+                         DNAME  SD_NUM12_Q1  SD_NUM12_Median  SD_NUM12_Q3
+------------------------------  -----------  ---------------  -----------
+Big Pine Unified                         16               16           16
+Big Valley Joint Unified                 53               53           53
+Butte County Office of Educati          124              139          154
+Calaveras County Office of Edu           28             69.5          111
+Colusa Unified                           10             78.5          147
+Contra Costa County Office of             8               15           22
+Del Norte County Office of Edu           14             27.5           41
+El Dorado County Office of Edu           51             72.5           94
+Fresno County Office of Educat            9             37.5           66
+Glenn County Office of Educati           18             25.5           33
+Humboldt County Office of Educ           18               38           58
+Imperial County Office of Educ           80              124          168
+Inyo County Office of Educatio           36               36           36
+Kelseyville Unified                     269            292.5          316
+Kern County Office of Educatio           41            193.5          346
+Kings County Office of Educati           19               56           93
+Lassen County Office of Educat           11               11           11
+Los Angeles County Office of E          105              249          393
+Madera County Office of Educat           13             29.5           46
+Marin County Office of Educati           25               29           33
+Mariposa County Office of Educ           21               21           21
+Mariposa County Unified                   9                9            9
+Mendocino County Office of Edu           48               48           48
+
+
+First we classify by district name, then lim it by sd_num12 (Socially Disadvantaged 2012) - using the means procedure,  output percentiles.

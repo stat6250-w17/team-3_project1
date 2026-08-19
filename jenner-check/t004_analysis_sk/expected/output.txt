@@ -1,0 +1,75 @@
+              Research Question - What are the top ten dis tricts having highest API score in year 2013 ?
+Rationale-This would help us determine which  top 10 district have good average API, so that new school and underperfor mers can follow their best practices.
+                                         TOP 10 District by Average API in 2013
+
+
+  Obs                   District Name  Total number of Schools  Average API of District
+-----  ------------------------------  -----------------------  -----------------------
+    1  Alpine County Unified                                 1                      805
+    2  Anderson Valley Unified                               1                      792
+    3  Contra Costa County Office of                         2                    753.5
+    4  Butte County Office of Educati                        2                    751.5
+    5  Big Valley Joint Unified                              1                      746
+    6  Fresno County Office of Educat                        2                    735.5
+    7  Mariposa County Unified                               1                      732
+    8  Kelseyville Unified                                   2                      731
+    9  Alameda County Office of Educa                        2                      725
+   10  Mariposa County Office of Educ                        1                      713
+
+... 18 more observations (showing 10 of 28)
+
+
+The SAS steps in the program is calculating average API scrore for each district and dropping _TYPE_ from the output.
+The output of mean is sorted by Average API
+We print the Top 10 Districts by Average API for 2013
+   Research Question -What are the average APIs  of major races for each county as compared with Average API for 2013
+         Rationale-This would help identify the races  that scores API below the average of overall county API
+                                      Average API by Race for each County in 2013
+
+
+ County Name  Average APIs  Average API of 2013  Average API of Asians 2013  Average API of Whites 2013  Average API of Hispanics 2013  Average API of African American 2013
+------------  ------------  -------------------  --------------------------  --------------------------  -----------------------------  ------------------------------------
+Average APIs=MEAN
+
+ County Name  Average APIs  Average API of 2013  Average API of Asians 2013  Average API of Whites 2013  Average API of Hispanics 2013  Average API of African American 2013  
+Alameda       MEAN                          725                         872                       714.5                            716                                 686.5
+Alpine        MEAN                          805                           .                         868                              .                                     .
+Amador        MEAN                          590                           .                         611                          571.5                                     .
+Butte         MEAN                        751.5                           .                       764.5                            713                                     .
+Calaveras     MEAN                        649.5                           .                       658.5                            726                                     .
+Colusa        MEAN                          688                           .                       782.5                          643.5                                     .
+Contra Costa  MEAN                        753.5                           .                       788.5                              .                                     .
+Del Norte     MEAN                        677.5                           .                         716                              .                                     .
+El Dorado     MEAN                        651.5                           .                         749                          595.5                                     .
+Fresno        MEAN                        735.5                           .                       749.5                            599                                     .
+Glenn         MEAN                          666                           .                       611.5                          634.5                                     .
+Humboldt      MEAN                        447.5                           .                       458.5                              .                                     .
+Imperial      MEAN                          622                           .                           .                            620                                     .
+Inyo          MEAN                          584                           .                         691                            566                                     .
+Kern          MEAN                          592                           .                         750                          572.5                                     .
+Kings         MEAN                          503                           .                         716                          504.5                                   584
+Lake          MEAN                          731                           .                       774.5                          693.5                                     .
+Lassen        MEAN                          652                           .                         708                            711                                     .
+Los Angeles   MEAN                        636.5                           .                           .                            651                                   545
+Madera        MEAN                          378                           .                         499                          369.5                                     .
+Marin         MEAN                          569                           .                         725                          570.5                                     .
+Mariposa      MEAN                        722.5                           .                       742.5                              .                                     .
+Mendocino     MEAN                          637                           .                       653.5                          643.5                                     .
+
+
+The SAS steps in the program calculates the average  API of major races in each county in 2013
+We print APIs for major races in each County for 2013
+    Research Question -What are the average APIs  of Directly funded Charter Schools Vs Non-Directly Funded Charter
+  Rationale-This would help the state Governmen t look at API perforamce of Charter Schools and allocate proper funds
+                                            Y = Charter not directly funded
+                                              D = Charter Directly funded 
+
+
+School Type  Number of Schools  District Average API
+-----------  -----------------  --------------------
+D                           10                   704
+Y                            7        651.5714285714
+
+
+The proc means steps in the program calculates the  average API for directly Vs Not directly funded Charter schools in 2013
+Proc prints Average APIs for Charter schools for 2013

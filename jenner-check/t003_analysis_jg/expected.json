@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T03:50:00Z",
+  "_captured_run_id": "r_6667885a8deb4b988825b02afd00978a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote api_analytic_file (45 rows, 19 columns).",
+    "NOTE: Output dataset rrt has 24 observations and 2 variables.",
+    "NOTE: Output dataset pctls has 28 observations and 4 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
